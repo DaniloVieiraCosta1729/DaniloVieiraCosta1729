@@ -51,7 +51,7 @@
 
   link: https://github.com/DaniloVieiraCosta1729/NASM/tree/main/ex_guanabara_assembly/Ex07_EasyMode
 
-  #### API para sanitização de texto
+  #### API para sanitização de texto (sanitização em assembly + network em c)
 
   <img width="889" height="655" alt="image" src="https://github.com/user-attachments/assets/c95ae801-d6df-4895-b18a-29af94034c24" />
 
