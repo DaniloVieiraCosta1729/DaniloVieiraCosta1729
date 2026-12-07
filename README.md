@@ -7,17 +7,15 @@
 <div >
   <div>
  <img align="right" style="float: right; margin: 10px;" src="https://github-readme-stats-fast.vercel.app/api/top-langs?username=DaniloVieiraCosta1729&layout=compact&theme=radical" />   
-<p>Sou formado em engenharia mecânica, mas busco migrar para o desenvolvimento back-end de aplicações web. Tenho muita curiosidade por ciência/engenharia da computação e essa curiosidade me levou, e ainda me leva, a estudar os fundamentos da área, sendo isso algo que eu acredito estar fortalecendo a minha habilidade de solução de problemas, independentemente da "stack" de desenvolvimento. </p>
-  
+<p>Sou formado em engenharia mecânica, mas busco migrar para o ensino de matemática. Acho computação e programação interessantes e por isso, de vez em quando, eu continuo adicionando conteúdo nesse site.</p>
 </div>
 
   ## Interesses
+  
+  Em 2025, explorei mais ou menos bem a área de sistemas, tendo criado alguns mini-projetos pessoais com as linguagens C, Assembly x86-64, C++. Já em 2026, eu acabei usando muito a linguagem C, mas explorei um pouco Fortran e LEAN. A razão de explorar LEAN é ter uma linguagem funcional pura para explorar programação funcional e também para usar na minha carreira profissional no futuro, como professor de matemática. Estou trabalhando em alguns projetos em 2026 como aplicativo de cadernos onde é possível escrever equações, desenhar, adicionar imagens e usar uma repl que permite gerar gráfico de funções, pesquisar algo com regex em vários cadernos etc. Esse ainda está em desenvolvimento, mas devo terminar a versão mínima em breve. Ele está sendo feito com c (servidor + api sqlite), assembly para algumas funções onde a implementação em assembly é bem direta e fácil, como em funções que trabalham sobre strings, e a stack básica da web (js, css, html).
+  Eu já vi uma versão desse projeto, mas essa versão antiga que eu fiz é consideravelmente mais simples e eu havia feito com node.js (para entender o básico de node). 
 
-  Estou agora em busca de aprender as tecnologias de desenvolvimento web .NET para projetos grandes e que exijam um alto grau de segurança e Node e Python para projetos menores, como Restful APIs e automações de tarefas. 
-
-  No último ano, explorei bastante a área de sistemas, tendo criado mini-projetos pessoais com as linguagens C, Assembly x86-64, C++. 
-
-  Entre os mini-projetos estão:
+  Entre os mini-projetos feitos em 2025 estão:
 
   - Um event-system em C, usando ponteiros e filas para criar a lógica de inscrição (não cheguei a implementar eventos de mais baixo nível, mas pretendo aprender a capturar eventos gerados por hardware interrupt, como eventos de mouse e teclado); 
 
